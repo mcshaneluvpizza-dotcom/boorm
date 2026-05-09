@@ -1,0 +1,12 @@
+{
+  "name": "fire desire ice fights",
+  "short_name": "fire desire ice fights",
+  "id": "com.example.gamename",
+  "description": "",
+  "orientation": "landscape",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "black",
+  "categories": ["games", "entertainment"],
+  "icons": []
+}
